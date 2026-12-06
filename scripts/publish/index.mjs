@@ -4,7 +4,7 @@ import GithubSlugger, { slug as headingSlug } from 'github-slugger';
 import { createHash, randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { frontmatter, metadata, serialize } from './content.mjs';
-import { parseMarkdown, printMarkdown, walk, wikiLinks, nodeText } from './markdown.mjs';
+import { parseMarkdown, printMarkdown, walk, wikiLinks, nodeText, validateMedia } from './markdown.mjs';
 
 const extensions = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.avif', '.pdf']);
 const inside = (root, file) => file === root || file.startsWith(root + path.sep);
@@ -111,6 +111,7 @@ export async function publish({ vault, repo, dryRun = false }) {
     const imageDefinitions = new Set();
     walk(tree, node => { if (node.type === 'imageReference') imageDefinitions.add(node.identifier); });
     const references = []; walk(tree, node => {
+      validateMedia(node, path.basename(note.file));
       if (node.type === 'text' && node.value.includes('%%')) throw new Error('Obsidian comments are unsupported; remove private annotations before export');
       if (node.type === 'html') throw new Error(`${path.basename(note.file)}: raw HTML is unsupported; use Markdown links`);
       if (['link', 'image', 'definition'].includes(node.type)) references.push(node);

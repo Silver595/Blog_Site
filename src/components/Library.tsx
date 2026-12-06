@@ -4,6 +4,7 @@ import { articles } from '../content';
 import { buildIndex, filterArticles } from '../lib/library.mjs';
 
 export const articleIndex = buildIndex(articles);
+const researchIndex = articleIndex.find(article => article.slug === 'india-anatomy-of-dysfunction');
 export default function Library() {
   const [params, setParams] = useSearchParams();
   const query = params.get('q') ?? '';
@@ -23,6 +24,7 @@ export default function Library() {
   function clear() { setInput(''); setParams({}); }
   return <main className="library-page" id="main">
     <header className="library-heading"><p className="eyebrow">FRAGMENTS FROM A RESTLESS MIND</p><h1>THOUGHTS, LEFT UNFINISHED.</h1><p>Some thoughts become answers. Others simply become questions worth keeping.</p></header>
+    {researchIndex && <Link className="article-back" to={`/posts/${researchIndex.slug}`}>{researchIndex.title} <span aria-hidden="true">↗</span></Link>}
     <section className="library-tools" aria-label="Find articles">
       <label htmlFor="article-search">SEARCH THE LIBRARY</label>
       <div className="search-row"><input id="article-search" type="search" value={input} onChange={event => setInput(event.target.value)} placeholder="Search notes, commands or text…" aria-controls="article-results" autoComplete="off" /><button type="button" onClick={clear} disabled={!input && !query}>Reset search</button></div>

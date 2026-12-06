@@ -2,6 +2,7 @@ import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkStringify from 'remark-stringify';
 import remarkGfm from 'remark-gfm';
+import { parseVideo } from '../../src/lib/video.mjs';
 
 const processor = unified().use(remarkParse).use(remarkGfm).use(remarkStringify);
 export function walk(node, fn) {
@@ -10,6 +11,11 @@ export function walk(node, fn) {
 }
 export function parseMarkdown(body) { return processor.parse(body); }
 export function printMarkdown(tree) { return processor.stringify(tree); }
+export function validateMedia(node, label) {
+  if (node.type === 'code' && node.lang === 'video' && (node.meta || !parseVideo(node.value))) {
+    throw new Error(`${label}: invalid video block`);
+  }
+}
 export function wikiLinks(tree) {
   // Only text AST nodes are transformed: fenced and inline code remain literal.
   function convert(parent) {

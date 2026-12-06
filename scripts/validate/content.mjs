@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import GithubSlugger from 'github-slugger';
 import { frontmatter, metadata } from '../publish/content.mjs';
-import { parseMarkdown, walk, nodeText } from '../publish/markdown.mjs';
+import { parseMarkdown, walk, nodeText, validateMedia } from '../publish/markdown.mjs';
 
 async function files(dir) {
   const result = [];
@@ -30,6 +30,7 @@ export async function validate(repo) {
   for (const [slug, post] of posts) {
     const urls = []; const definitions = new Set(); const references = [];
     walk(post.tree, node => {
+      validateMedia(node, slug);
       if (node.type === 'html') throw new Error(`${slug}: raw HTML is unsupported`);
       if (node.type === 'text' && /!?\[\[.*?\]\]/.test(node.value)) throw new Error(`${slug}: unconverted wikilink`);
       if (['link', 'image', 'definition'].includes(node.type)) urls.push(node.url);

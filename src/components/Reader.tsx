@@ -6,6 +6,19 @@ import rehypeSlug from 'rehype-slug';
 import Prism from '../vendor/prism';
 import { articleIndex } from './Library';
 import { relatedArticles } from '../lib/library.mjs';
+import { parseVideo } from '../lib/video.mjs';
+
+function ArticleVideo({ source }: { source: string }) {
+  const [loaded, setLoaded] = useState(false);
+  const video = parseVideo(source);
+  if (!video) return <p>Video unavailable.</p>;
+  return <figure className="article-video">
+    {loaded ? <iframe src={video.embed} title={video.title} loading="lazy" allowFullScreen
+      sandbox="allow-scripts allow-same-origin allow-presentation" referrerPolicy="strict-origin-when-cross-origin" /> :
+      <button type="button" onClick={() => setLoaded(true)}>Load video from YouTube</button>}
+    <figcaption><a href={video.watch} target="_blank" rel="noopener noreferrer">Watch on YouTube — {video.title}</a></figcaption>
+  </figure>;
+}
 
 function CodeBlock({ children }: { children?: ReactNode }) {
   const element = isValidElement<{ children?: string; className?: string }>(children) ? children : null;
@@ -21,6 +34,7 @@ function CodeBlock({ children }: { children?: ReactNode }) {
     try { await navigator.clipboard.writeText(code); setStatus('Copied'); }
     catch { setStatus('Copy failed. Select and copy the code.'); }
   }
+  if (element?.props.className === 'language-video') return <ArticleVideo source={code.replace(/\n$/, '')} />;
   return <div className="code-block"><div className="code-toolbar"><span>{language}</span><button type="button" aria-label={`Copy ${language} code`} onClick={copy}>Copy code</button></div><span className="copy-status" role="status">{status}</span><pre tabIndex={0} aria-label={`${language} code`}><code className={`language-${name}`} {...(html ? { dangerouslySetInnerHTML: { __html: html } } : { children: code })} /></pre></div>;
 }
 function Heading({ level, id, children }: { level: 1 | 2 | 3 | 4 | 5 | 6; id?: string; children?: ReactNode }) {

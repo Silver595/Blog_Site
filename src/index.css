@@ -1,4 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+
+.article-video { margin: 24px 0; }
+.article-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.article-video button { padding: 10px 14px; color: var(--paper); background: transparent; border: 1px solid var(--line); cursor: pointer; }
+.article-video figcaption { margin-top: 10px; font-size: .85em; }
 @import "tailwindcss";
 :root{--ink:#090909;--paper:#f1efe9;--line:rgba(241,239,233,.18);--lime:#d7ff43}
 html{scroll-behavior:smooth}

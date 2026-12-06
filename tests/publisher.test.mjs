@@ -6,6 +6,7 @@ import path from 'node:path';
 import { publish } from '../scripts/publish/index.mjs';
 import { validate } from '../scripts/validate/content.mjs';
 import { serialize } from '../scripts/publish/content.mjs';
+import { parseVideo } from '../src/lib/video.mjs';
 const base = { title: 'TCP', description: 'TCP explained', date: '2026-11-17', category: 'Networking', publish: true };
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'obsidian-publisher-'));
@@ -41,6 +42,37 @@ test('dry-run writes nothing', async t => {
   const f = await fixture(t); await f.write('TCP.md');
   assert.equal((await publish({ ...f, dryRun: true })).articles, 1);
   await assert.rejects(fs.access(f.output));
+});
+test('exports and validates a constrained video block', async t => {
+  const f = await fixture(t);
+  const block = JSON.stringify({ provider: 'youtube', id: 'abcdefghijk', title: 'Video title' });
+  const body = `\`\`\`video\n${block}\n\`\`\`\n`;
+  await f.write('TCP.md', body);
+  await publish(f);
+  assert.ok((await fs.readFile(path.join(f.output, 'tcp.md'), 'utf8')).includes(body));
+  assert.equal(await validate(f.repo), 1);
+  assert.deepEqual(parseVideo(block), {
+    title: 'Video title',
+    embed: 'https://www.youtube-nocookie.com/embed/abcdefghijk',
+    watch: 'https://www.youtube.com/watch?v=abcdefghijk',
+  });
+  const invalid = [
+    '{', 'null', '[]',
+    '{"provider":"youtube","id":"https://example.org","title":"Video"}',
+    '{"provider":"youtube","id":"abcdefghijk","title":"<iframe>"}',
+    '{"provider":"youtube","id":"abcdefghijk","title":"Video","autoplay":true}',
+    '{"provider":"other","id":"abcdefghijk","title":"Video"}',
+    '{"provider":"youtube","id":"abcdefghijk\\n","title":"Video"}',
+  ];
+  for (const data of invalid) {
+    const badBody = `\`\`\`video\n${data}\n\`\`\`\n`;
+    await f.write('TCP.md', badBody);
+    assert.equal(parseVideo(data), null);
+    await assert.rejects(publish(f), /invalid video block/);
+    assert.ok((await fs.readFile(path.join(f.output, 'tcp.md'), 'utf8')).includes(body));
+    await fs.writeFile(path.join(f.repo, 'src/content/posts/direct.md'), serialize(base, badBody));
+    await assert.rejects(validate(f.repo), /invalid video block/);
+  }
 });
 for (const [name, body] of [
   ['private target', '[[Private]]'], ['ordinary private link', '[private](Private.md)'],

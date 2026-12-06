@@ -83,8 +83,19 @@ image alt text; image sizing aliases such as `|300` are not implemented.
 GFM tables, task lists, lists, blockquotes, headings and code blocks are preserved.
 Wikilinks inside code stay literal. Obsidian comments (`%%...%%`) are rejected in
 text to avoid unintentionally exposing annotations. Raw HTML is rejected. Mermaid
-fences and math remain source text for now. Use normal HTTPS links to YouTube or
-other media; there is no iframe or arbitrary HTML execution.
+fences and math remain source text for now. Use ordinary HTTPS links for most media.
+For a YouTube video that belongs inline, use a `video` fence with the exact fields
+below. The video ID is the 11-character identifier from the original watch URL.
+
+````markdown
+```video
+{"provider":"youtube","id":"abcdefghijk","title":"Descriptive video title"}
+```
+````
+
+The reader loads the privacy-enhanced player after a click and provides a direct
+watch link. Use the surrounding Markdown to credit the publisher and explain the
+relevant time range. Arbitrary iframe URLs and raw HTML are rejected.
 
 ## Publish deliberately
 
