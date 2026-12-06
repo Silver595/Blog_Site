@@ -62,8 +62,16 @@ test('exports and validates a constrained video block', async t => {
     '{"provider":"youtube","id":"abcdefghijk","title":"<iframe>"}',
     '{"provider":"youtube","id":"abcdefghijk","title":"Video","autoplay":true}',
     '{"provider":"other","id":"abcdefghijk","title":"Video"}',
+    '{"provider":"youtube","id":"abcdefghijk","title":"Video","start":"12"}',
+    '{"provider":"youtube","id":"abcdefghijk","title":"Video","start":20,"end":19}',
+    '{"provider":"youtube","id":"abcdefghijk","title":"Video","end":0}',
     '{"provider":"youtube","id":"abcdefghijk\\n","title":"Video"}',
   ];
+  assert.deepEqual(parseVideo(JSON.stringify({ provider: 'youtube', id: 'abcdefghijk', title: 'Clip', start: 12, end: 34 })), {
+    title: 'Clip',
+    embed: 'https://www.youtube-nocookie.com/embed/abcdefghijk?start=12&end=34',
+    watch: 'https://www.youtube.com/watch?v=abcdefghijk&t=12s',
+  });
   for (const data of invalid) {
     const badBody = `\`\`\`video\n${data}\n\`\`\`\n`;
     await f.write('TCP.md', badBody);

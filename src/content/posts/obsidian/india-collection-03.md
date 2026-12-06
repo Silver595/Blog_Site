@@ -19,7 +19,7 @@ Whether streets, housing and public services let people move safely and meet rec
 
 * 21. **Potholes and road construction** · Research pending. Separate construction defects from maintenance lapses.
 * 22. [Congestion and lost time](/posts/india-traffic-congestion-road-safety) · Evidence checked 2026-12-06. What traffic data show about time lost in Indian cities, and what police and WHO records reveal about the separate toll of road crashes.
-* 23. **Urban flooding and drainage** · Research pending. Test drainage performance against rainfall and flood records.
+* 23. [Urban flooding and drainage](/posts/india-urban-flooding) · Evidence checked 2026-12-06. Audits in Bengaluru and Chennai trace lost warning capacity, gaps in drainage and the limits of global flood maps.
 * 24. **Urban planning** · Research pending. Compare land-use plans with development and service coverage.
 * 25. **Public transport crowding** · Research pending. Measure passenger loads relative to service capacity.
 * 26. **Pedestrian infrastructure** · Research pending. Audit continuous footpaths, crossings and physical barriers.

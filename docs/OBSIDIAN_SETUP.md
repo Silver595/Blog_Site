@@ -97,6 +97,10 @@ The reader loads the privacy-enhanced player after a click and provides a direct
 watch link. Use the surrounding Markdown to credit the publisher and explain the
 relevant time range. Arbitrary iframe URLs and raw HTML are rejected.
 
+Add optional integer `start` and `end` values in seconds from the start of the
+original video to show a particular segment. An omitted `start` defaults to zero.
+`end` must be greater than the start. The fallback watch link opens at `start`.
+
 ## Publish deliberately
 
 Run from the website checkout:

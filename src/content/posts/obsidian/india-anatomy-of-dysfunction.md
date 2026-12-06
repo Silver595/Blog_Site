@@ -17,11 +17,16 @@ featured: false
 
 ## Investigations with findings
 
+* [What Happens After the Waste Truck Leaves](/posts/india-public-waste-dumping) · Evidence checked 2026-12-06. Collection statistics, disposal rules and the records behind Delhi’s Ghazipur dumpsite.
+* [Walking Is a Right. Where Is the Footpath?](/posts/india-pedestrian-rights) · Evidence checked 2026-12-06. A Supreme Court judgment put pedestrians first. Crash records and a street-level test show what implementing that right would require.
 * [India and the Cost of Air Pollution](/posts/india-air-pollution) · Evidence checked 2026-12-06. What district mortality records, international exposure estimates and a satellite pass reveal about fine-particle pollution.
 * [Groundwater Withdrawals and Recharge](/posts/india-groundwater) · Evidence checked 2026-12-06. The national groundwater budget is below its annual extraction threshold, while withdrawals in Punjab, Rajasthan and Haryana exceed their annual extractable resources.
 * [Traffic Congestion and Road Safety](/posts/india-traffic-congestion-road-safety) · Evidence checked 2026-12-06. What traffic data show about time lost in Indian cities, and what police and WHO records reveal about the separate toll of road crashes.
+* [Urban Flooding and Broken Warning Systems](/posts/india-urban-flooding) · Evidence checked 2026-12-06. Audits in Bengaluru and Chennai trace lost warning capacity, gaps in drainage and the limits of global flood maps.
 * [Working Hours and Purchasing Power](/posts/india-working-hours) · Evidence checked 2026-12-06. What surveys capture about the length of the Indian working week, and what an hour of employee pay buys across countries.
 * [Youth Unemployment](/posts/india-youth-unemployment) · Evidence checked 2026-12-06. Why the national unemployment rate, the odds of finding a job and the share of young people outside work and education tell different stories.
+* [What Rural Students Can Read and Calculate](/posts/india-foundational-learning) · Evidence checked 2026-12-06. School enrolment is near universal among rural children aged 6–14. A household assessment shows what many students can do after five grades.
+* [School Facilities on Paper and in Use](/posts/india-school-facilities) · Evidence checked 2026-12-06. How school access differs by state and what inspections reveal about facilities reported as available.
 * [Marriage Before Adulthood](/posts/india-child-marriage) · Evidence checked 2026-12-06. Age at first marriage has risen, but the national average conceals a wide rural and state divide.
 * [What Indian Households Pay for Healthcare](/posts/india-healthcare-affordability) · Evidence checked 2026-12-06. National accounts, hospital bills and patient interviews show where families still pay directly for care.
 * [Child Growth and Undernutrition](/posts/india-child-undernutrition) · Evidence checked 2026-12-06. Stunting fell in India's latest household survey. Wasting barely moved, and the evidence calls for different responses.
@@ -29,6 +34,8 @@ featured: false
 * [When Information Requests Stall](/posts/india-right-to-information) · Evidence checked 2026-12-06. Measuring the distance between filing a request, receiving records and pursuing an appeal.
 * [What India's Court Backlog Measures](/posts/india-judicial-delays) · Evidence checked 2026-12-06. Parliamentary records and litigant interviews show the scale and cost of unresolved cases in India's courts.
 * [Undertrial Imprisonment in India](/posts/india-undertrial-imprisonment) · Evidence checked 2026-12-06. Year-end prison counts show how much of India's prison system holds people awaiting trial and how long some remain there.
+* [Unpaid Work and Who Gets Time Back](/posts/india-unpaid-work-time) · Evidence checked 2026-12-06. India’s national time diaries and a two-city household study show how paid work can expand while unpaid responsibilities stay put.
+* [Mental Health Stigma and Reaching Care](/posts/india-mental-health-stigma) · Evidence checked 2026-12-06. A rural trial and follow-up interviews show why attitudes, intended behaviour and actual access to care can move differently.
 
 ## Thematic collections
 

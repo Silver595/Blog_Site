@@ -40,3 +40,5 @@ featured: false
 * [When Information Requests Stall](/posts/india-right-to-information) compares the outcomes countries report and identifies a missing common measure for response times.
 
 India's own historical and regional trends appear in the investigations so readers can examine differences in coverage next to the figures. The selected countries and cities vary with the measure.
+
+The second batch adds a [global flood-exposure baseline](/posts/india-urban-flooding) and evidence on [rural learning](/posts/india-foundational-learning), [school facilities](/posts/india-school-facilities) and [unpaid work](/posts/india-unpaid-work-time). Follow the definitions and coverage beside each comparison.

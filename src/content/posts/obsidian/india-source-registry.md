@@ -27,6 +27,35 @@ edition specified beside the claim in the investigation.
 * SRC-ANA-05 · World Bank WDI from WHO · 2026-12-06 access · IND-HLT-065-04. [Prevalence of anaemia among children](https://api.worldbank.org/v2/country/IND;BGD;IDN;BRA;CHN;JPN;WLD;SAS;PAK/indicator/SH.ANM.CHLD.ZS?format=json\&date=2019:2025\&per_page=100)
 * SRC-ANA-06 · WHO · 2026-12-06 access · IND-HLT-065-04. [Anaemia in women and children, Global Health Observatory](https://www.who.int/data/gho/data/themes/topics/anaemia_in_women_and_children)
 
+## Civic batch 2026 12 06
+
+* SRC-CIVIC-PED-01 · Supreme Court of India · 2026-12-06 access · IND-PED-01. [Supreme Court judgment, 2026 INSC 647](https://api.sci.gov.in/supremecourt/2024/42514/42514_2024_3_1501_71888_Judgement_19-Jun-2026.pdf)
+* SRC-CIVIC-PED-02 · Ministry of Road Transport and Highways · 2026-12-06 access · IND-PED-02. [Lok Sabha unstarred question 1939, Road Accidents, Fatalities & Road Safety](https://www.sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1939_spQtse.pdf)
+* SRC-CIVIC-PED-03 · World Health Organization · 2026-12-06 access · IND-PED-03. [Global Status Report on Road Safety 2023, official release](https://www.who.int/news/item/13-12-2023-despite-notable-progress-road-safety-remains-urgent-global-issue)
+* SRC-CIVIC-PED-04 · World Health Organization · 2026-12-06 access · IND-PED-04. [Road safety is everyone’s job](https://www.youtube.com/watch?v=Q4yBQ7qEmUU)
+* SRC-CIVIC-WASTE-01 · Ministry of Environment, Forest and Climate Change · 2026-12-06 access · IND-WASTE-01. [Lok Sabha unstarred question 50, Solid Waste Management](https://sansad.in/getFile/loksabhaquestions/annex/186/AU50_IQkGYW.pdf?source=pqals)
+* SRC-CIVIC-WASTE-02 · Planning Department, Government of NCT of Delhi · 2026-12-06 access · IND-WASTE-02. [Economic Survey of Delhi 2025–26, Environment chapter](https://delhiplanning.delhi.gov.in/sites/default/files/2026-03/economic_survey_english_0.pdf#page=166)
+* SRC-CIVIC-WASTE-03 · Commission for Air Quality Management · 2026-12-06 access · IND-WASTE-03. [Municipal Solid Waste Management, legacy waste liquidation progress table](https://caqm.nic.in/FileUploadDomain/WebsiteDocument/Documents/State%20Action%20Plans/0cbe2170-a252-4b3f-af9c-7057ce5051e8.pdf#page=5)
+* SRC-CIVIC-WASTE-04 · FacetsOfNonStickPans via Wikimedia Commons · 2026-12-06 access · IND-WASTE-04. [Workers on top of Ghazipur landfill 2013.jpg](https://commons.wikimedia.org/wiki/File:Workers_on_top_of_Ghazipur_landfill_2013.jpg)
+* SRC-CIVIC-WASTE-05 · National Green Tribunal docket; court commissioner Katyayni · 2026-12-06 access · IND-WASTE-05. [Report of the Court Commissioner, O.A. 481/2024](https://www.greentribunal.gov.in/sites/default/files/news_updates/REPORT%20BY%20COURT%20COMMISSIONER%20IN%20OA%20NO.%20481%20of%202024%20NEWS%20ITEM%20TITLED%20MAJOR%20FIRE%20ERUPTS%20AT%20DELHI%2CS%20GHAZIPUR%20LANDFILL%20SITE%20SMOKE%20ENGULFS%20REGION%20APPEARING%20IN%20THE%20HINDUSTAN%20TIMES%20DATED%2021.04.2024.pdf#page=4)
+* SRC-CIVIC-WASTE-06 · Gazette of India · 2026-12-06 access · IND-WASTE-06. [Solid Waste Management Rules, 2026, S.O. 388(E)](https://egazette.gov.in/WriteReadData/2026/269620.pdf)
+* SRC-CIVIC-WASTE-07 · World Bank · 2026-12-06 access · IND-WASTE-07. [What a Waste 3.0, About and Core Coverage](https://www.worldbank.org/en/publication/what-a-waste)
+* SRC-CIVIC-WASTE-08 · Press Information Bureau, Government of India · 2026-12-06 access · IND-WASTE-08. [One home, four bins | Solid Waste Management Rules 2026 (Hindi)](https://www.youtube.com/watch?v=lEBiG36b6Wg)
+
+## Education foundations and facilities
+
+* SRC-EDU-ASER-NAT · ASER Centre · 2026-12-06 access · IND-EDU-041-01, IND-EDU-041-03. [ASER 2024 National Findings](https://asercentre.org/wp-content/uploads/2022/12/ASER-2024-National-findings.pdf)
+* SRC-EDU-ASER-DECK · ASER Centre · 2026-12-06 access · IND-EDU-041-01, IND-EDU-041-02. [ASER 2024 national presentation](https://asercentre.org/wp-content/uploads/2022/12/ASER-2024-All-India-ppt-Jan-27-11am.pdf)
+* SRC-EDU-ASER-TASK · ASER Centre · 2026-12-06 access · IND-EDU-041-04. [ASER 2024 assessment tasks](https://asercentre.org/wp-content/uploads/2022/12/ASER-2024-assessment-tasks.pdf)
+* SRC-EDU-ASER-VIDEO · ASER Centre · 2026-12-06 access · IND-EDU-041-05. [ASER 2024: National findings](https://www.youtube.com/watch?v=qOCX_zPWuoY)
+* SRC-EDU-TARL · National Bureau of Economic Research · 2026-12-06 access · IND-EDU-041-06. [Mainstreaming an Effective Intervention: Evidence from Randomized Evaluations of Teaching at the Right Level in India](https://www.nber.org/system/files/working_papers/w22746/w22746.pdf)
+* SRC-EDU-WB-LP · World Bank · 2026-12-06 access · IND-EDU-041-07. [India Learning Poverty Brief, April 2024 Version 2](https://documents1.worldbank.org/curated/en/099090524113131044/pdf/P179209-8dbd998a-95f1-4709-9001-7c6f4b92d182.pdf)
+* SRC-EDU-UDISE26 · Ministry of Education via Press Information Bureau · 2026-12-06 access · IND-EDU-044-01. [UDISE+ 2025–26 release](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2282141\&lang=2\&reg=48)
+* SRC-EDU-CAG-OD · Comptroller and Auditor General of India · 2026-12-06 access · IND-EDU-044-02. [Performance Audit Report on School Education in Odisha, Report No. 5 of 2025](https://saiindia.gov.in/uploads/download_audit_report/2025/Report_No_05_2025_PA_School_Education_English-069381708a8ee97.79293039.pdf)
+* SRC-EDU-UDISE25 · Ministry of Education · 2026-12-06 access · IND-EDU-044-03. [UDISE+ 2024–25 (NEP structure)](https://dashboard.udiseplus.gov.in/report-new-v.6-demo2025/static/media/UDISE%2B2024_25_Booklet_nep.ea09e672a163f92d9cfe.pdf)
+* SRC-EDU-JMP · WHO/UNICEF Joint Monitoring Programme · 2026-12-06 access · IND-EDU-044-04. [WASH in Schools service ladders](https://data.unicef.org/topic/water-and-sanitation/wash-in-schools/)
+* SRC-EDU-KER-PHOTO · Wikimedia Commons / Pkgmohan · 2026-12-06 access · IND-EDU-044-05. [Government High School Pinavoorkudy IT Lab.jpg](https://commons.wikimedia.org/w/index.php?title=File:Government_High_School_Pinavoorkudy_IT_Lab.jpg\&oldid=1119084520)
+
 ## Family health
 
 * SRC-NFHS6-001 · IIPS and Ministry of Health and Family Welfare · 2026-12-06 access · IND-SOC-055-01, IND-SOC-055-02, IND-HLT-064-01, IND-HLT-064-02. [National Family Health Survey (NFHS-6) 2023–24: India and State/UT Fact Sheets](https://nhm.gov.in/New-Update-2025-26/NFHS-6-factsheet.pdf)
@@ -132,6 +161,24 @@ edition specified beside the claim in the investigation.
 * SRC-UTR-04 · United Nations Statistics Division / UNODC · 2026-12-06 access · IND-JUS-083-05. [SDG indicator 16.3.2 metadata](https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-02.pdf)
 * SRC-UTR-05 · India Code · 2026-12-06 access · IND-JUS-083-06. [Bharatiya Nagarik Suraksha Sanhita, 2023](https://www.indiacode.nic.in/bitstream/123456789/21544/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf)
 * SRC-UTR-06 · Supreme Court of India · 2026-12-06 access · IND-JUS-083-06. [Order of 23 August 2024 in In Re Inhuman Conditions in 1382 Prisons, W.P.(C) No. 406/2013](https://api.sci.gov.in/supremecourt/2013/18545/18545_2013_9_2_55018_Order_23-Aug-2024.pdf)
+
+## Urban flooding
+
+* SRC-FLOOD-01 · Comptroller and Auditor General of India · 2026-12-06 access · IND-URB-023-01. [Disaster Management in Karnataka, Report No. 8 of 2025](https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-8-OF-2025---ENGLISH-0694389fd547e10.69426873.pdf)
+* SRC-FLOOD-02 · Comptroller and Auditor General of India · 2026-12-06 access · IND-URB-023-02, IND-URB-023-04. [Flood Management and Response in Chennai and its Suburban Areas, Report No. 4 of 2017](https://saiindia.gov.in/uploads/download_audit_report/2017/Report_No_4_of_2017_-_Performance_Audit_of_Flood_Management_and_Response_in_Chennai_and_its_Suburban_Area.pdf)
+* SRC-FLOOD-03 · Indian Air Force via Wikimedia Commons · 2026-12-06 access · IND-URB-023-03. [Chennai Airport submerged during December 2015 Tamil Nadu flood](https://commons.wikimedia.org/wiki/File:Chennai_Airport_submerged_during_December_2015_Tamil_Nadu_flood.jpg)
+* SRC-FLOOD-04 · World Bank · 2026-12-06 access · IND-URB-023-05. [Rapid Urban Growth in Flood Zones: Global Evidence since 1985](https://documents1.worldbank.org/curated/en/099546404212214703/pdf/IDU0ef8bc63a022b304b7c08e7c04aac815d4d98.pdf)
+* SRC-FLOOD-05 · India Today · 2026-12-06 access · IND-URB-023-06. [Bengaluru Flood News: Bellandur Witnesses Massive Traffic Jam Following Heavy Rainfall | WATCH](https://www.youtube.com/watch?v=ZW_S24GX75A)
+
+## Wellbeing batch 2
+
+* SRC-WEL-01 · National Statistics Office, MoSPI · 2026-12-06 access · IND-WEL-093-01. [Time Use Survey Fact Sheet, January–December 2024](https://mospi.gov.in/sites/default/files/publication_reports/TUS_Factsheet_25022025.pdf)
+* SRC-WEL-02 · International Labour Organization and Indian Institute for Human Settlements · 2026-12-06 access · IND-WEL-093-02. [Reproducing a Household: Recognizing and Assessing Paid and Unpaid Domestic Work in Urban India](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40sro-new_delhi/documents/publication/wcms_864850.pdf)
+* SRC-WEL-03 · International Labour Organization · 2026-12-06 access · IND-WEL-093-03. [The Impact of Care Responsibilities on Women’s Labour Force Participation](https://www.ilo.org/sites/default/files/2024-10/GEDI-STAT%20brief_formatted_28.10.24_final.pdf)
+* SRC-WEL-04 · International Labour Organization · 2026-12-06 access · IND-WEL-093-04. [How does paid and unpaid domestic work get quantified in Indian households?](https://www.youtube.com/watch?v=vztIqcycHAc)
+* SRC-WEL-05 · JAMA Psychiatry · 2026-12-06 access · IND-WEL-097-01. [Mental Health Care Support in Rural India: A Cluster Randomized Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/39141372/)
+* SRC-WEL-06 · JMIR Mental Health · 2026-12-06 access · IND-WEL-097-02. [Barriers and Facilitators in the Implementation of the Systematic Medical Appraisal, Referral, and Treatment (SMART) Mental Health Digital Intervention in Rural India: Mixed Methods Process Evaluation Study](https://mental.jmir.org/2026/1/e89164)
+* SRC-WEL-07 · The Live Love Laugh Foundation · 2026-12-06 access · IND-WEL-097-03. [How does India perceive Mental Health? TLLLF 2018 National Survey Report](https://www.youtube.com/watch?v=HzDd_zsaPo0)
 
 ## Working hours
 

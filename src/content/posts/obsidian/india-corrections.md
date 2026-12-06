@@ -33,3 +33,7 @@ First public edition. Twelve investigations and the international perspectives a
 * [Anaemia and the Change in Measurement](/posts/india-anaemia) records why the change from capillary to venous blood testing, combined with age and cutoff changes, prevents a simple before-and-after claim.
 
 For subsequent corrections, record the date, article, claim ID, original statement, corrected statement and reason. Update the article, evidence record and any chart made from the corrected data. Preserve the prior source version privately where lawful.
+
+## Second research batch
+
+Seven investigations were added on waste, walking, flooding, rural learning, school facilities, unpaid work and mental-health stigma. The record now contains 19 investigations.
