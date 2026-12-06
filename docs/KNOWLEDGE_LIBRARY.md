@@ -1,5 +1,12 @@
 # Knowledge library milestone
 
+The main navigation opens `/library`. The India research folder follows the
+published research index's thematic links and each theme's linked investigations.
+The Posts list shows the collection as one result. Searches can match its contents
+and carry the query into the collection. Articles keep their `/posts/:slug` URLs.
+Existing `/paths/:slug` reading sequences are still available from the library
+when they have published lessons.
+
 `/posts` is now a searchable, topic-filtered library. Existing `/posts/:slug` URLs
 and the Obsidian exporter are unchanged. The homepage links to the library.
 

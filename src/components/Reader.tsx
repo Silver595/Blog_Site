@@ -4,7 +4,7 @@ import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import rehypeSlug from 'rehype-slug';
 import Prism from '../vendor/prism';
-import { articleIndex } from './Library';
+import { articleIndex, indiaCollection, indiaLibraryUrl } from '../library';
 import { relatedArticles } from '../lib/library.mjs';
 import { parseVideo } from '../lib/video.mjs';
 
@@ -59,8 +59,11 @@ export default function Reader() {
   if (!article) return <main className="not-found"><span>ERROR 404</span><h1>THIS PATH DOES NOT EXIST.</h1><Link to="/posts">BROWSE THE LIBRARY</Link></main>;
   const position = articleIndex.indexOf(article); const previous = articleIndex[position - 1]; const next = articleIndex[position + 1];
   const related = relatedArticles(articleIndex, article);
+  const folder = indiaCollection?.folderByPost.get(article.slug) ?? indiaCollection?.folders.find(item => item.note.slug === article.slug)?.note.slug;
+  const inCollection = indiaCollection?.members.has(article.slug);
+  const back = inCollection ? `${indiaLibraryUrl}${folder ? `/${folder}` : ''}` : '/posts';
   return <main className="article-page" id="main">
-    <Link className="article-back" to="/posts">← ALL FIELD NOTES</Link>
+    <Link className="article-back" to={back}>{folder ? '← BACK TO FOLDER' : inCollection ? '← INDIA RESEARCH' : '← ALL FIELD NOTES'}</Link>
     <div className="post-meta"><time dateTime={article.date}>{article.date}</time></div>
     <h1>{article.title}</h1><p className="article-description">{article.description}</p>
     <ul className="tags" aria-label="Article tags">{article.tags.map(tag => <li key={tag}><Link to={`/posts?q=${encodeURIComponent(tag)}`}>{tag}</Link></li>)}</ul>
@@ -72,6 +75,6 @@ export default function Reader() {
       {next && <Link to={`/posts/${next.slug}`}><span>NEXT →</span>{next.title}</Link>}
     </nav>}
     {related.length > 0 && <section className="related-articles"><h2>CONTINUE EXPLORING</h2>{related.map(item => <Link key={item.slug} to={`/posts/${item.slug}`}>{item.title}<span aria-hidden="true"> ↗</span></Link>)}</section>}
-    <Link className="article-back" to="/posts">← BACK TO LIBRARY</Link>
+    <Link className="article-back" to={back}>{inCollection ? '← BACK TO COLLECTION' : '← BACK TO POSTS'}</Link>
   </main>;
 }

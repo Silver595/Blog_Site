@@ -9,20 +9,37 @@ const normalize = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '
 export function buildIndex(articles) {
   return articles.filter(article => article.publish === true && (article.draft === undefined || article.draft === false)).map(article => {
     const tree = parser.parse(article.body); const headings = []; const slugger = new GithubSlugger();
-    const words = [];
+    const words = []; const postLinks = new Set();
     function visit(node) {
       if (node.type === 'heading') headings.push({ id: slugger.slug(text(node)), title: text(node), depth: node.depth });
       if (['text', 'code', 'inlineCode'].includes(node.type)) words.push(node.value);
+      const post = node.type === 'link' && /^\/posts\/([a-z0-9-]+)(?:#.*)?$/.exec(node.url);
+      if (post) postLinks.add(post[1]);
       for (const child of node.children ?? []) visit(child);
     }
     visit(tree);
     const bodyText = words.join(' ');
-    return { ...article, headings, readingMinutes: Math.max(1, Math.ceil(bodyText.split(/\s+/).filter(Boolean).length / 200)), searchText: normalize([article.title, article.description, ...article.tags, bodyText].join(' ')) };
+    return { ...article, headings, postLinks: [...postLinks], readingMinutes: Math.max(1, Math.ceil(bodyText.split(/\s+/).filter(Boolean).length / 200)), searchText: normalize([article.title, article.description, ...article.tags, bodyText].join(' ')) };
   });
 }
 export function filterArticles(index, query = '') {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return index.filter(article => terms.every(term => article.searchText.includes(term)));
+}
+export function buildIndiaCollection(index) {
+  const root = index.find(article => article.slug === 'india-anatomy-of-dysfunction');
+  if (!root) return null;
+  const members = new Map(index.filter(article => article.category === root.category).map(article => [article.slug, article]));
+  const folderSlugs = new Set(root.postLinks.filter(slug => /^india-collection-\d{2}$/.test(slug) && members.has(slug)));
+  const folderByPost = new Map();
+  const folders = [...folderSlugs].map(slug => {
+    const note = members.get(slug);
+    const posts = note.postLinks.filter(target => members.has(target) && target !== root.slug && !folderSlugs.has(target));
+    for (const post of posts) folderByPost.set(post, slug);
+    return { note, posts: posts.map(target => members.get(target)) };
+  });
+  const documents = [...members.values()].filter(article => article.slug !== root.slug && !folderSlugs.has(article.slug) && !folderByPost.has(article.slug));
+  return { root, folders, documents, folderByPost, members };
 }
 export function buildLearningPaths(index) {
   const groups = new Map();

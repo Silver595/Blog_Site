@@ -4,12 +4,14 @@ import {
   createBrowserRouter,
   RouterProvider,
   Link,
+  Navigate,
   Outlet,
   ScrollRestoration,
 } from "react-router";
 const Library = lazy(() => import('./components/Library'));
 const Reader = lazy(() => import('./components/Reader'));
 const Paths = lazy(() => import('./components/Paths'));
+const Collections = lazy(() => import('./components/Collections'));
 import "./index.css";
 
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
@@ -28,7 +30,7 @@ function Header() {
     <nav className={menuOpen ? "nav-links is-open" : "nav-links"} aria-label="Main navigation">
       <Link to="/" onClick={closeMenu}>HOME</Link>
       <Link to="/posts" onClick={closeMenu}>POSTS</Link>
-      <Link to="/paths" onClick={closeMenu}>LEARNING PATHS</Link>
+      <Link to="/library" onClick={closeMenu}>LIBRARY</Link>
     </nav>
     <button className="menu-button" type="button" aria-label="Toggle navigation"
       aria-expanded={menuOpen} onClick={() => setMenuOpen((value) => !value)}><span /><span /></button>
@@ -63,7 +65,10 @@ const router = createBrowserRouter([{
     { index: true, Component: Home },
     { path: "posts", Component: Library },
     { path: "posts/:slug", Component: Reader },
-    { path: "paths", Component: Paths },
+    { path: "library", Component: Collections },
+    { path: "library/:collection", Component: Collections },
+    { path: "library/:collection/:folder", Component: Collections },
+    { path: "paths", element: <Navigate to="/library" replace /> },
     { path: "paths/:slug", Component: Paths },
     { path: "*", Component: NotFound },
   ],

@@ -129,15 +129,21 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;o
 .table-scroll{overflow-x:auto;max-width:100%;margin:24px 0}.article-content .table-scroll table{display:table;width:100%;margin:0}.article-content img{display:block;margin:24px auto;max-height:800px;object-fit:contain}.article-neighbors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:54px 0 32px;border-top:1px solid var(--line);padding-top:28px}.article-neighbors a{color:var(--paper);text-decoration:none;font-size:16px;line-height:1.5}.article-neighbors span{display:block;font-size:10px;color:var(--lime);margin-bottom:12px}.related-articles{padding:28px 0;border-top:1px solid var(--line)}.related-articles h2{font-size:11px;letter-spacing:.1em;color:#aaa99e;margin-bottom:20px}.related-articles a{display:block;padding:12px 0;color:var(--paper);text-decoration:none}.related-articles a:hover,.article-neighbors a:hover{color:var(--lime)}
 @media(max-width:720px){.library-page{padding:110px 20px 60px}.library-tools{margin-top:36px}.search-row{flex-wrap:wrap}.search-row input{flex-basis:100%}.article-page{padding:110px 20px 60px}.article-neighbors{grid-template-columns:1fr}.article-content{font-size:1rem}.table-of-contents{padding:18px}.code-toolbar{padding:8px 12px}.article-content .code-block pre{padding:16px}.library-card h2{overflow-wrap:anywhere}}
 
-/* Learning paths share the editorial palette. */
+/* Library and reading sequences */
+.collection-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;color:var(--paper);font-size:12px}
+.collection-breadcrumb a{color:var(--lime)}
+.collection-list{list-style:none;margin:24px 0 48px;padding:0;border-top:1px solid var(--line)}
+.collection-list li{border-bottom:1px solid var(--line)}
+.collection-list a{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px;padding:22px 0;color:var(--paper);text-decoration:none}
+.collection-list a:hover strong{color:var(--lime)}
+.collection-entry-copy{flex:1 1 280px;min-width:0;overflow-wrap:anywhere}
+.collection-entry-copy strong{font-size:clamp(1rem,2.5vw,1.4rem);font-weight:600}
+.collection-entry-copy small{display:block;margin-top:8px;color:#b6b5ae;line-height:1.6}
+.collection-page .paths-heading{font-size:clamp(2.3rem,6vw,5rem);overflow-wrap:anywhere}
 .paths-page{max-width:1160px;margin:0 auto;padding:150px 4vw 100px;min-height:100svh}
 .paths-heading{font-size:clamp(3rem,8vw,7rem);font-weight:600;letter-spacing:-.07em;line-height:1.05;margin:20px 0}
 .paths-intro{max-width:650px;color:#b6b5ae;line-height:1.8;font-size:14px;margin:20px 0 48px}
-.paths-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
-.path-card{display:flex;min-height:235px;flex-direction:column;justify-content:space-between;gap:20px;padding:28px;border:1px solid #55554f;color:var(--paper);text-decoration:none;background:#151513}
-.path-card:hover{border-color:var(--lime)}.path-card h2{font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:-.045em;line-height:1.2;margin:18px 0}
-.path-card .path-meta,.path-detail-meta{color:#bbb9b0;font-size:11px;letter-spacing:.08em}
-.path-card .path-action{color:var(--lime);font-size:11px}
+.path-detail-meta{color:#bbb9b0;font-size:11px;letter-spacing:.08em}
 .path-detail-back{color:var(--lime);font-size:12px;text-decoration:none}
 .path-lesson-list{list-style:none;padding:0;margin:38px 0;border-top:1px solid #55554f}
 .path-lesson-list li{border-bottom:1px solid #55554f}
@@ -148,7 +154,7 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;o
 .path-lesson-copy small{display:block;margin-top:10px;font-size:12px;line-height:1.6;color:#b6b5ae}
 .path-lesson-duration{font-size:10px;white-space:nowrap;color:#aaa99f}
 .path-empty{padding:35px 0;color:#b6b5ae}
-@media(max-width:720px){.paths-page{padding:110px 20px 70px}.path-card{min-height:195px}.path-lesson-list a{grid-template-columns:30px minmax(0,1fr);gap:16px}.path-lesson-duration{grid-column:2}}
+@media(max-width:720px){.paths-page{padding:110px 20px 70px}.path-lesson-list a{grid-template-columns:30px minmax(0,1fr);gap:16px}.path-lesson-duration{grid-column:2}}
 
 /* Keep the original IBM Plex Mono layout with a plain homepage background. */
 .hero{background:var(--ink)}

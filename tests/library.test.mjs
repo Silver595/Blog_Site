@@ -1,8 +1,21 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex, filterArticles, relatedArticles } from '../src/lib/library.mjs';
+import { buildIndex, buildIndiaCollection, filterArticles, relatedArticles } from '../src/lib/library.mjs';
 const article = { publish: true, draft: false, slug: 'tcp', title: 'TCP Handshake', description: 'Reliable transport', tags: ['packets'], body: '## Connection\n\nUse tcpdump to inspect packets.', date: '2026-11-17' };
 const index = buildIndex([article, { ...article, slug: 'linux', title: 'Linux Tools', tags: ['shell'], body: 'Use systemctl', description: 'Admin commands' }]);
+test('research folders follow published collection links and exclude unrelated posts', () => {
+  const research = { ...article, category: 'India Research' };
+  const root = { ...research, slug: 'india-anatomy-of-dysfunction', body: '[Environment](/posts/india-collection-02) [Missing](/posts/india-collection-03)' };
+  const theme = { ...research, slug: 'india-collection-02', body: '[Index](/posts/india-anatomy-of-dysfunction) [Air](/posts/india-air#data) [Air again](/posts/india-air) [External](/posts/tcp) [Draft](/posts/india-draft)' };
+  const collection = buildIndiaCollection(buildIndex([root, theme, article,
+    { ...research, slug: 'india-air' }, { ...research, slug: 'india-methodology' }, { ...research, slug: 'india-draft', draft: true }]));
+  assert.deepEqual(collection.folders.map(folder => folder.posts.map(post => post.slug)), [['india-air']]);
+  assert.deepEqual(collection.documents.map(post => post.slug), ['india-methodology']);
+  assert.equal(collection.folderByPost.get('india-air'), theme.slug);
+  assert.equal(collection.members.has(article.slug), false);
+  assert.equal(collection.members.has('india-draft'), false);
+  assert.equal(buildIndiaCollection(index), null);
+});
 test('search matches title, description, tags and content without case sensitivity', () => {
   for (const query of ['TCP', 'Reliable', 'PACKETS', 'tcpdump']) assert.deepEqual(filterArticles(index, query).map(a => a.slug), ['tcp']);
 });
